@@ -4,7 +4,7 @@
 >
 > 通过 AI 视觉定位（`aiTap` / `aiInput` / `aiQuery` / `aiAssert`），用自然语言代替 CSS / XPath 选择器完成页面定位、操作与断言；配合四层架构（components → pages → services → tests）组织用例，并生成带失败截图的 Allure 可视化报告。
 >
-> 被测站点：[TesterHome](https://testerhome.com) — 国内知名测试技术社区
+
 
 ---
 
