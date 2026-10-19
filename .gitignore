@@ -8,6 +8,7 @@ dist/
 allure-results/
 allure-report/
 test-results/
+midscene_run/
 
 # 历史报告（可选择保留）
 # reports/
